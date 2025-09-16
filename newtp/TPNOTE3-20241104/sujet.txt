@@ -1,0 +1,2 @@
+votre écran fait 1000px
+Emplillement à 992px

@@ -1,0 +1,164 @@
+/*---------- CSS de base ------------*/
+/* reset sommaire */
+html, body {
+    margin: 0;
+    padding: 0;
+    font-size: 0.625em; /*pour 1em = 10px */
+
+}
+/* source de la cascade */
+body {
+    font: 1.7em/1.9em arial, sans-serif;
+	box-sizing: border-box;
+}
+* {
+	box-sizing: inherit;
+}
+/* cadres */
+header, footer, main, section {
+    display: block; /* pour IE */
+}
+main {
+    margin: 0 10px;
+    padding:1px 0; /*fusion de marges*/
+}
+
+/* menu de navigation */
+nav {
+    font: 0.9em arial, sans-serif;
+}
+nav ul {
+    max-width:960px;
+    border:3px dotted gray;
+    padding:0;
+    display: flex;
+}
+nav li a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    display: block;
+    padding: 1em;
+}
+nav li a:hover, nav li a:focus {
+    text-decoration: underline;
+}
+
+/* titraille etc. */
+h1 {
+    text-align: center;
+}
+code {
+    font-size: 1.2em;
+    color:#FF3366;
+}
+/* les classes */
+.lait {
+    background-color: #FF9900;
+}
+.fruit {
+    background-color: #669933;
+}
+
+/* ------------- À COMPLÉTER ------------*/
+
+/*----- test 1 -----*/
+#one nav ul li {
+    flex: initial;
+    list-style: none;
+    text-align: center;
+    flex-basis:230px;
+    width: 250px;
+}
+/* the winner is :   ------------*/
+
+/*------- test 2 -------*/
+
+#two nav ul li {
+    flex: initial;
+    list-style: none;
+    text-align: center;
+    flex-basis: auto;
+    width: 230px;
+
+}
+/* the winner is :     ------------*/
+
+/*------- test 3 -------*/
+#three nav ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+#three nav ul li {
+    flex: initial;
+    max-width: 240px;
+    list-style: none;
+    text-align: center;
+   
+}
+/* the winner is :   ------------*/
+
+/*------- test 3 bis -------*/
+#three-b nav ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+#three-b nav ul li {
+    flex: initial;
+    width: 240px;
+    list-style: none;
+    text-align: center;
+   
+}
+/* the winner is :   ------------*/
+
+/*------- test 4 -------*/
+#four nav ul {
+    display: flex;
+
+}
+#four nav ul li {
+    flex: initial;
+    flex-basis: 100%;
+    width: 230px;
+    list-style: none;
+    text-align: center;
+
+}
+/* the winner is :      ------------*/
+
+/*------- test 5 -------*/
+
+#five nav ul li {
+    flex: initial;
+    flex-basis: auto;
+    width: 230px;
+    list-style: none;
+    text-align: center;
+
+}
+/* the winner is :    ------------*/
+
+/*------- test 6 -------*/
+
+#six nav ul li {
+    flex:initial;
+    flex-basis: 100%;
+    min-width: 250px;
+    list-style: none;
+    text-align: center;
+
+}
+/* the winner is :   ------------*/
+
+/*------- test 7 -------*/
+
+#seven nav ul li {
+    flex: initial;
+    flex-basis: 100%;
+    width: 230px;
+    list-style: none;
+    text-align: center;
+
+}
+/* the winner is :    ------------*/

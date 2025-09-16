@@ -1,0 +1,151 @@
+<!doctype html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Tests Priorités</title>
+    <link href="style-prio.css" rel="stylesheet" type="text/css" media="screen" />
+</head>
+<body>
+    <main>
+    <h1>Tests de priorités flexbox</h1>
+    <p>Le parent (<code>ul</code>) a une taille maximum de 960 pixels. Chaque item de liste devrait donc occuper 240 pixels pour une répartition harmonieuse.<br />Il s'agit de tester l'influence de chaque propriété lors de modifications de le taille de la fenêtre du navigateur.</p>
+    <p><strong>Réaliser chaque test puis proposer  un ordre des priorités dans la partie conclusion.</strong></p>
+<section id="one">
+   <h2>Test 1 : <code>width:valeur</code> contre <code>flex-basis:valeur</code></h2> 
+   <ul>
+       <li>Mettre les valeurs par défaut pour <code>flex-grow</code> et <code>flex-shrink</code></li>
+       <li>Mettre <code>flex-basis</code> à 230 pixels</li>
+       <li>Définir le <code>width</code> à 250 pixels</li>
+    </ul>
+    <nav>
+        <ul>
+            <li class="lait"><a href="#">Les Vaches</a></li>
+            <li class="fruit"><a href="#">Les Pommiers</a></li>
+            <li class="lait"><a href="#">Le Lait</a></li>
+            <li class="fruit"><a href="#">Le Cidre</a></li>
+        </ul>
+    </nav>
+</section>
+        <section id="two">
+   <h2>Test 2 : <code>width:valeur</code> contre <code>flex:auto</code></h2> 
+   <ul>
+       <li>Mettre les valeurs par défaut pour <code>flex-grow</code> et <code>flex-shrink</code></li>
+       <li>Mettre <code>flex-basis</code> à auto</li>
+       <li>Définir un <code>width</code> à 230 pixels</li>
+    </ul>
+    <nav>
+        <ul>
+            <li class="lait"><a href="#">Les Vaches</a></li>
+            <li class="fruit"><a href="#">Les Pommiers</a></li>
+            <li class="lait"><a href="#">Le Lait</a></li>
+            <li class="fruit"><a href="#">Le Cidre</a></li>
+        </ul>
+    </nav>
+</section>
+<section id="three">
+   <h2>Test 3 : <code>flex-wrap</code> contre <code>max-width</code></h2> 
+   <ul>
+        <li>Mettre les valeurs par défaut pour <code>flex-grow</code> et <code>flex-shrink</code> et <code>flex-basis</code></li>
+       <li>Définir un <code>max-width</code> à 240 pixels</li>
+       <li>Attribuer un <code>flex-wrap: wrap</code> au parent des flex-item (c'est à dire au parent des <code>li</code>)</li>
+    </ul>
+    <nav>
+        <ul>
+            <li class="lait"><a href="#">Les Vaches</a></li>
+            <li class="fruit"><a href="#">Les Pommiers</a></li>
+            <li class="lait"><a href="#">Le Lait</a></li>
+            <li class="fruit"><a href="#">Le Cidre</a></li>
+        </ul>
+    </nav>
+</section>
+
+<section id="three-b">
+   <h2>Test 3 bis : <code>flex-wrap</code> contre <code>width</code></h2> 
+   <ul>
+        <li>Mettre les valeurs par défaut pour <code>flex-grow</code> et <code>flex-shrink</code> et <code>flex-basis</code></li>
+       <li>Définir un <code>width</code> à 240 pixels</li>
+       <li>Attribuer un <code>flex-wrap: wrap</code> au parent des flex-item (c'est à dire au parent des <code>li</code>)</li>
+    </ul>
+    <nav>
+        <ul>
+            <li class="lait"><a href="#">Les Vaches</a></li>
+            <li class="fruit"><a href="#">Les Pommiers</a></li>
+            <li class="lait"><a href="#">Le Lait</a></li>
+            <li class="fruit"><a href="#">Le Cidre</a></li>
+        </ul>
+    </nav>
+</section>
+        
+<section id="four">
+   <h2>Test 4 : <code>flex-wrap</code> contre <code>flex-shrink</code></h2> 
+   <ul>
+       <li>Mettre les valeurs par défaut pour <code>flex-grow</code> et <code>flex-shrink</code></li>
+       <li>Mettre la taille <code>flex-basis</code> à 100 %</li>
+       <li>Attribuer un <code>flex-wrap: wrap</code> au parent des flex-item</li>
+    </ul>
+    <nav>
+        <ul>
+            <li class="lait"><a href="#">Les Vaches</a></li>
+            <li class="fruit"><a href="#">Les Pommiers</a></li>
+            <li class="lait"><a href="#">Le Lait</a></li>
+            <li class="fruit"><a href="#">Le Cidre</a></li>
+        </ul>
+    </nav>
+</section>
+
+<section id="five">
+   <h2>Test 5 : <code>width:valeur</code> contre <code>flex-grow:1</code></h2> 
+   <ul>
+       <li>Mettre à 1 les valeurs  pour <code>flex-grow</code> et <code>flex-shrink</code></li>
+       <li>Mettre <code>flex-basis</code> à auto</li>
+       <li>Définir un <code>width</code> à 230 pixels</li>
+    </ul>
+    <nav>
+        <ul>
+            <li class="lait"><a href="#">Les Vaches</a></li>
+            <li class="fruit"><a href="#">Les Pommiers</a></li>
+            <li class="lait"><a href="#">Le Lait</a></li>
+            <li class="fruit"><a href="#">Le Cidre</a></li>
+        </ul>
+    </nav>
+</section>
+        <section id="six">
+   <h2>Test 6 : <code>min-width:valeur</code> contre <code>flex-basis:100%</code></h2> 
+   <ul>
+       <li>Mettre les valeurs par défaut pour <code>flex-grow</code> et <code>flex-shrink</code></li>
+       <li>Mettre <code>flex-basis</code> à 100 %</li>
+       <li>Définir un <code>min-width</code> à 250 pixels</li>
+    </ul>
+    <nav>
+        <ul>
+            <li class="lait"><a href="#">Les Vaches</a></li>
+            <li class="fruit"><a href="#">Les Pommiers</a></li>
+            <li class="lait"><a href="#">Le Lait</a></li>
+            <li class="fruit"><a href="#">Le Cidre</a></li>
+        </ul>
+    </nav>
+</section>
+<section id="seven">
+   <h2>Test 7 : <code>max-width:valeur</code> contre <code>flex-basis:100%</code></h2> 
+   <ul>
+       <li>Mettre les valeurs par défaut pour <code>flex-grow</code> et <code>flex-shrink</code></li>
+       <li>Mettre <code>flex-basis</code> à 100 %</li>
+       <li>Définir un <code>max-width</code> à 230 pixels</li>
+    </ul>
+    <nav>
+        <ul>
+            <li class="lait"><a href="#">Les Vaches</a></li>
+            <li class="fruit"><a href="#">Les Pommiers</a></li>
+            <li class="lait"><a href="#">Le Lait</a></li>
+            <li class="fruit"><a href="#">Le Cidre</a></li>
+        </ul>
+    </nav>
+</section>
+<section>
+    <h2>Conclusion</h2>
+    
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+1-
+Réaliser l'exercice 5 comme la copie d'écran
+réaliser 3 versions :
+- version 1 : version "verte"
+- version 2 : version "bleue"
+- version 3 : version "noire" : complète
+
+
+
+2-
+reprendre ex5 et placer des composants de votre choix dans les sections, les asides, 
+les articles
+(paragraphes, images, slider, menu, bouton)
+
+Privilégier l'utilisation des class BOOTSTRAP à la place de coder du style CSS.
+
+Réaliser deux Webdesign : écran > à 1000 px et écran < à 1000px.
+
+
+
+
